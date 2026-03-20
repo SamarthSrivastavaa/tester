@@ -1,0 +1,11 @@
+{
+  "name": "small-node-project",
+  "version": "1.0.0",
+  "description": "A very small Node.js project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
